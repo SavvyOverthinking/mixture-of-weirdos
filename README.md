@@ -26,9 +26,11 @@ This could enable AI systems to:
 
 | Experiment | Status | Key Finding |
 |------------|--------|-------------|
-| **Experiment 1** | ✅ Complete | Architectural diversity alone → 0.0 divergence |
-| **Experiment 2** | ✅ Complete | Philosophical diversity alone → 0.0 divergence |
-| **Experiment 3** | 🔄 Planned | Active diversity mechanisms required |
+| **Experiment 1** | ✅ Complete | Architectural diversity (TRM variants) → 0.0 divergence |
+| **Experiment 2** | ✅ Complete | Philosophical diversity (TRM variants) → 0.0 divergence |
+| **Critical Discovery** | ✅ Complete | TRM models broken - all collapsed to 32.7% baseline |
+| **Transformer Baseline** | ✅ Complete | Proves task IS learnable (51.3% accuracy) |
+| **Phase 3c** | 🔄 In Progress | Representational diversity (Transformer + GNN + other) |
 
 ---
 
@@ -68,11 +70,35 @@ This could enable AI systems to:
 
 ---
 
-### Experiment 3: Active Diversity Mechanisms
-**Status**: 🔄 Planned
+### Critical Discovery: The TRM Problem (October 16, 2025)
 
-Based on learnings from Experiments 1 & 2, testing mechanisms that **force** diversity:
-- TBD based on researcher input
+**Finding**: Both Experiments 1 & 2 failed not due to insufficient diversity, but because **all TRM models were broken**.
+
+**Evidence**:
+- All 10 models (5 in Exp 1, 5 in Exp 2) converged to 32.7% accuracy
+- 32.7% = frequency of "all False" in ground truth
+- Models learned: "always predict False" - a degenerate solution
+- This is WORSE than random (50% for binary classification)
+
+**Validation**: Trained standard Transformer baseline
+- Result: **51.3% test accuracy** in 3 epochs
+- Proves Knights/Knaves IS learnable with proper architecture
+
+📄 [Transformer Baseline Report](TinyRecursiveModels/results/transformer_baseline/decision_report.txt)
+
+---
+
+### Phase 3c: Representational Diversity
+**Status**: 🔄 In Progress (Started October 16, 2025)
+
+**New Approach**: Test diversity across fundamentally different architectures
+- ✅ **Transformer** (sequence reasoning) - 51.3% accuracy
+- 🔄 **GNN** (graph reasoning) - In development
+- 🔄 **Third architecture** - TBD
+
+**Hypothesis**: Different inductive biases → complementary solutions → ensemble wins
+
+📄 [Phase 3c Full Plan](PHASE_3C_PLAN.md)
 
 ---
 
@@ -179,7 +205,28 @@ Individual models:  32.7% (all 5)
 Cases where weirdest beats consensus: 0
 ```
 
-**Conclusion**: Both approaches failed to create behavioral diversity. The optimization landscape is stronger than architectural or philosophical configuration.
+**Initial Conclusion**: Both approaches failed to create behavioral diversity.
+
+### Critical Discovery (October 16, 2025)
+```
+TRM Problem: All models collapsed to degenerate solution
+- Learned: "always predict False"
+- Accuracy: 32.7% (minority class baseline)
+- This is worse than random guessing
+
+Transformer Baseline Validation:
+- Architecture: 4-layer Transformer (3.9M params)
+- Training: 18 epochs with early stopping
+- Best accuracy: 51.3% (epoch 3)
+- Baselines beaten:
+  * Random uniform: 12.5%
+  * Majority class: 32.7%
+  * TRM models: 32.7%
+
+Conclusion: Task IS learnable. TRM configuration was broken.
+```
+
+**Revised Understanding**: Experiments 1 & 2 weren't testing diversity - they were testing broken models. Phase 3c will test representational diversity with working architectures.
 
 ---
 

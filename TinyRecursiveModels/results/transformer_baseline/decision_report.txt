@@ -1,0 +1,10 @@
+================================================================================
+TRANSFORMER BASELINE - DECISION REPORT
+================================================================================
+
+Completed: 2025-10-16 12:06:23
+Training time: 1.2 minutes
+
+Best Test Accuracy: 51.3% (epoch 3)
+Final Decision: LEARNABLE
+
