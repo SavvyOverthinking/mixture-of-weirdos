@@ -1,198 +1,278 @@
-# Mixture of Weirdos
+# Mixture of Weirdos 🤖🎭
 
-**Can selecting divergent solutions from an ensemble beat consensus?**
+**Can selecting the most divergent solution from an ensemble outperform consensus when the consensus is wrong?**
 
-A research project exploring whether optimizing for solution divergence (selecting "weirdos") finds correct answers that majority voting misses.
-
-## Project Status
-
-🔬 **Experiment 1: COMPLETE** - Control study (null result)  
-🚧 **Experiment 2: IN PROGRESS** - Philosophical diversity
+A rigorous investigation into whether "weirdness" (divergence from consensus) correlates with correctness in AI reasoning systems.
 
 ---
 
-## The Hypothesis
+## 🎯 The Core Hypothesis
 
-In ensemble learning, we typically use consensus (majority vote). But what if the most divergent solution - the "weirdo" that disagrees most with others - is actually correct when consensus fails?
+Traditional ensemble methods use **majority voting** (wisdom of crowds). But what if the outlier—the model that disagrees most—is actually correct when everyone else is wrong?
 
-**Core question:** Does selecting for divergence find novel/correct solutions that consensus misses?
+**Mixture of Weirdos** proposes:
+- Train diverse models with different reasoning strategies
+- Calculate which solution is most divergent from consensus  
+- Test if the "weirdest" solution beats consensus on hard cases
+
+This could enable AI systems to:
+- Find novel solutions that uniform thinking misses
+- Break out of consensus failure modes
+- Leverage cognitive diversity, not just majority vote
 
 ---
 
-## Experiment 1: Architectural Diversity (Control)
+## 📊 Current Status
 
-### Setup
-- **5 TRM variants** with different architectures:
-  - Conservative (2 layers, 256 hidden, 4 cycles)
-  - Deep (4 layers, 256 hidden, 4 cycles)
-  - Fast (2 layers, 128 hidden, 2 cycles)
-  - Exploratory (2 layers, 256 hidden, 8 cycles)
-  - Wide (2 layers, 768 hidden, 4 cycles)
-- **Training:** 500 epochs on 18,000 knights/knaves logic puzzles
-- **Test:** 300 held-out puzzles
-- **Evaluation:** Compare Consensus vs Weirdest (most divergent) vs Random
+| Experiment | Status | Key Finding |
+|------------|--------|-------------|
+| **Experiment 1** | ✅ Complete | Architectural diversity alone → 0.0 divergence |
+| **Experiment 2** | ✅ Complete | Philosophical diversity alone → 0.0 divergence |
+| **Experiment 3** | 🔄 Planned | Active diversity mechanisms required |
 
-### Results
+---
 
+## 🔬 Experiments
+
+### Experiment 1: Architectural Diversity (Control)
+**Approach**: Train 5 TRM variants with different architectures
+- Conservative (2 layers, 256 hidden, 4 cycles)
+- Deep (4 layers, 256 hidden, 4 cycles)
+- Fast (2 layers, 128 hidden, 2 cycles)
+- Exploratory (2 layers, 256 hidden, 8 cycles)
+- Wide (2 layers, 768 hidden, 4 cycles)
+
+**Result**: 
+- ❌ **0.0 divergence** across 300 test puzzles
+- All models converged to identical behavior (32.7% accuracy)
+- **Lesson**: Passive architectural differences insufficient
+
+📄 [Full Analysis](docs/EXPERIMENT_1.md)
+
+---
+
+### Experiment 2: Philosophical Diversity
+**Approach**: Encode different problem-solving strategies into training
+- **Lateral Thinker** - Explores unexpected solutions (2-10 cycles)
+- **Deep Analyzer** - Follows logic deeply (6 cycles, 3 layers)
+- **Assumption Challenger** - Questions conclusions (3 H_cycles)
+- **Systematic Decomposer** - Divide and conquer (768 hidden)
+- **Fast Pattern Matcher** - Quick intuition (2-4 cycles)
+
+**Result**:
+- ❌ **0.0 divergence** across 300 test puzzles
+- All models converged to identical behavior (32.7% accuracy)
+- **Lesson**: Philosophical constraints alone insufficient
+
+📄 [Full Analysis](docs/EXPERIMENT_2.md)
+
+---
+
+### Experiment 3: Active Diversity Mechanisms
+**Status**: 🔄 Planned
+
+Based on learnings from Experiments 1 & 2, testing mechanisms that **force** diversity:
+- TBD based on researcher input
+
+---
+
+## 💡 Key Insights
+
+### What We've Learned (So Far)
+
+**The Convergence Problem**:
+> In supervised learning with identical data and objectives, passive structural differences—whether architectural or philosophical—are insufficient to produce behavioral diversity. Optimization convergence dominates configuration.
+
+**Both experiments showed**:
+- Same training data + same loss function → same solution
+- Architectural variety doesn't overcome optimization landscape
+- All paths lead to the same local minimum (32.7% accuracy)
+
+**This is valuable knowledge**:
+- Most research hides null results
+- We're documenting that structural diversity ≠ behavioral diversity
+- Informs design of systems requiring genuine cognitive diversity
+
+### Why This Matters
+
+For **Mixture of Weirdos** to work, we need:
+1. ✅ Multiple models (we have this)
+2. ❌ **Behavioral diversity** (we don't have this yet)
+3. ❓ Selection mechanism (can't test until #2 works)
+
+**Next**: Experiment 3 must implement **active diversity mechanisms** that force models to find different solutions.
+
+---
+
+## 🛠️ Technical Details
+
+### Dataset
+- **Task**: Knights and Knaves logic puzzles
+- **Train**: 18,000 puzzles
+- **Test**: 300 puzzles
+- **Format**: Determine if characters are Knights (truth-tellers) or Knaves (liars)
+
+### Models
+- **Architecture**: Tiny Recursive Model (TRM) with Adaptive Computation Time
+- **Training**: 500 epochs per model
+- **Framework**: PyTorch with custom recursive reasoning
+
+### Evaluation Metrics
+- **Divergence**: Hamming distance between model predictions
+- **Consensus**: Majority vote across ensemble
+- **Weirdest**: Most divergent prediction from ensemble
+- **Success Criteria**: Cases where weirdest correct but consensus wrong
+
+---
+
+## 🚀 Reproduction
+
+### Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/SavvyOverthinking/mixture-of-weirdos.git
+cd mixture-of-weirdos
+
+# Set up environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+# Generate puzzle dataset
+python puzzle_generator.py
+
+# Train models (Experiment 2 example)
+cd TinyRecursiveModels
+.\train_philosophical.bat  # Windows
+# or: ./train_philosophical.sh  # Linux/Mac
+
+# Evaluate
+python evaluate_philosophical.py
 ```
-Total test examples: 300
-Average divergence: 0.000 ← NO BEHAVIORAL DIVERSITY
 
+### Full Documentation
+See [QUICKSTART.md](QUICKSTART.md) for detailed setup instructions.
+
+---
+
+## 📈 Results Summary
+
+### Experiment 1 (Architectural Diversity)
+```
+Average divergence: 0.000
 Consensus accuracy: 32.7%
 Weirdest accuracy:  32.7%
-Random accuracy:    32.7%
-
-Individual models:  ALL 32.7%
+Individual models:  32.7% (all 5)
 
 Cases where weirdest beats consensus: 0
-Cases where consensus beats weirdest: 0
 ```
 
-### Key Finding
+### Experiment 2 (Philosophical Diversity)
+```
+Average divergence: 0.000
+Puzzles with divergence: 0 (0.0%)
+Consensus accuracy: 32.7%
+Weirdest accuracy:  32.7%
+Individual models:  32.7% (all 5)
 
-**Architectural diversity ≠ Behavioral diversity**
+Cases where weirdest beats consensus: 0
+```
 
-Despite different model architectures and random seeds, all 5 models converged to identical behavior (0.0 divergence on all 300 test cases). They learned the same solution strategy and made the same mistakes.
-
-**Why this happened:**
-- Identical training data
-- Identical loss function
-- Identical optimization objective
-- Architectural differences were insufficient to overcome training convergence
-
-**Lesson:** To create behavioral diversity, we need diversity in the TRAINING PROCESS, not just model structure.
+**Conclusion**: Both approaches failed to create behavioral diversity. The optimization landscape is stronger than architectural or philosophical configuration.
 
 ---
 
-## Experiment 2: Philosophical Diversity (In Progress)
+## 🎓 Scientific Value
 
-Based on Experiment 1's findings, we're training 5 models with **different problem-solving philosophies**:
+### Why Document Null Results?
 
-1. **Lateral Thinker** - Explore unexpected paths, avoid obvious solutions
-2. **Deep Analyzer** - Follow chains of logic deeply (5 Whys approach)
-3. **Assumption Challenger** - Question initial conclusions, reconsider
-4. **Systematic Decomposer** - Divide and conquer, solve incrementally
-5. **Fast Pattern Matcher** - Quick heuristics, trust intuition
+Most ML research only publishes positive results. We're documenting the full journey:
 
-### Implementation Strategy
+1. **Hypothesis**: Can divergence-selection beat consensus?
+2. **Test 1**: Architectural diversity → Failed (0.0 divergence)
+3. **Test 2**: Philosophical diversity → Failed (0.0 divergence)
+4. **Learning**: Need active diversity mechanisms
+5. **Test 3**: [Next iteration based on learnings]
 
-Each model gets:
-- Different halting parameters (how long they "think")
-- Different training data subsets
-- Different architectural biases
-- Different optimization parameters
+**This is how science actually works**: iteration, null results, and refinement.
 
-This encodes philosophical differences in how they approach problems.
+### Implications
 
----
+**For Ensemble Learning**:
+- Training multiple models on same data doesn't guarantee diversity
+- Need explicit diversity mechanisms (different data, objectives, or penalties)
 
-## Repository Structure
+**For AI Safety**:
+- Redundancy ≠ diversity
+- Multiple models can share failure modes
+- Consensus can be confidently wrong
 
-```
-mixture-of-weirdos/
-├── README.md                          # This file
-├── docs/
-│   ├── EXPERIMENT_1.md                # Detailed writeup
-│   └── EXPERIMENT_2.md                # Next iteration
-├── TinyRecursiveModels/               # Core code
-│   ├── dataset/
-│   │   └── build_logic_puzzle_dataset.py
-│   ├── models/
-│   ├── config/
-│   │   ├── trm_configs/               # Experiment 1 configs
-│   │   └── philosophical_configs.py   # Experiment 2 configs
-│   ├── trm_inference.py
-│   ├── evaluate_mixture_of_weirdos.py
-│   └── train_all_clean.bat
-├── results/
-│   ├── experiment_1/
-│   │   └── mixture_of_weirdos_results.json
-│   └── experiment_2/
-│       └── (pending)
-├── requirements.txt
-└── LICENSE
-```
+**For Cognitive Diversity Research**:
+- Structural variety insufficient for behavioral variety
+- Active interventions required
+- Validates need for explicit diversity in multi-agent systems
 
 ---
 
-## Reproducing Experiment 1
+## 🔮 Future Directions
 
-### Setup
-```bash
-pip install -r requirements.txt
-cd TinyRecursiveModels
-```
+Based on Experiments 1 & 2, promising approaches for Experiment 3:
 
-### Generate Dataset
-```bash
-python dataset/build_logic_puzzle_dataset.py --num-train 2000 --num-test 300
-```
+### Training-Time Diversity
+- **Different data subsets**: Each model sees different examples
+- **Diversity loss**: Penalize agreement explicitly
+- **Different objectives**: Optimize for different goals
+- **Adversarial training**: Reward correct + divergent
 
-### Train Models
-```bash
-# Trains all 5 variants (conservative, deep, fast, exploratory, wide)
-# ~12 hours on RTX 4090
-train_all_clean.bat
-```
+### Inference-Time Diversity (Fastest to Test)
+- **Temperature sampling**: Same model, different sampling strategies
+- **Prompt perturbations**: Add noise to inputs
+- **Decoding strategies**: Top-k, top-p, beam search variations
 
-### Evaluate
-```bash
-python evaluate_mixture_of_weirdos.py
-```
+### Multi-Modal Ensembles
+- Combine fundamentally different architectures (TRM + Transformer + MLP)
+- Different inductive biases may naturally diverge
 
 ---
 
-## Key Insights
+## 📚 Documentation
 
-### What We Learned
-
-1. **Architectural diversity is necessary but not sufficient** - Different model structures don't guarantee different behaviors
-2. **Training process matters** - Models trained identically will converge similarly
-3. **Null results are valuable** - This control establishes what doesn't work
-4. **Philosophical approach matters** - How models are trained to think may matter more than how they're structured
-
-### Scientific Value
-
-This work demonstrates:
-- Proper experimental design (control before treatment)
-- Reproducible methodology
-- Honest reporting of null results
-- Iterative hypothesis refinement
+- [Experiment 1: Architectural Diversity](docs/EXPERIMENT_1.md)
+- [Experiment 2: Philosophical Diversity](docs/EXPERIMENT_2.md)
+- [Quick Start Guide](QUICKSTART.md)
+- [Results Data](results/)
 
 ---
 
-## Next Steps
+## 🤝 Contributing
 
-1. Complete Experiment 2 (philosophical diversity)
-2. If successful, write up results
-3. Apply to digital limbic system architecture
-4. Explore diversity mechanisms in ensemble learning
-
----
-
-## Citation
-
-If you use this work, please cite:
-
-```
-@misc{mixture_of_weirdos_2025,
-  title={Mixture of Weirdos: Exploring Divergence-Based Selection in Ensemble Learning},
-  author={[Your Name]},
-  year={2025},
-  url={https://github.com/[your-username]/mixture-of-weirdos}
-}
-```
+This is open research. Contributions welcome:
+- Alternative diversity mechanisms
+- Different tasks/datasets
+- Theoretical analysis
+- Replication studies
 
 ---
 
-## License
+## 📜 License
 
-MIT License - See LICENSE file
+MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
-## Acknowledgments
+## 🙏 Acknowledgments
 
-Built on [Samsung's TinyRecursiveModels](https://github.com/SamsungSAILMontreal/TinyRecursiveModels)
+- **TinyRecursiveModels**: Base architecture from [original repository]
+- **Dataset**: Knights and Knaves logic puzzles
+- **Inspiration**: Mixture of Experts, ensemble learning, and cognitive diversity research
 
-Inspired by questions about novel thinking, behavioral diversity, and whether weirdness finds truth.
+---
+
+## 📧 Contact
+
+Questions? Ideas for Experiment 3? Open an issue or reach out!
+
+---
+
+**Current Status**: Two experiments complete, both null results. Preparing Experiment 3 with active diversity mechanisms based on learnings. This is the messy, honest reality of research. 🔬

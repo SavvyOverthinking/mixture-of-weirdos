@@ -1,0 +1,3642 @@
+{
+  "individual_correct": {
+    "lateral_thinker": 98,
+    "deep_analyzer": 98,
+    "assumption_challenger": 98,
+    "systematic_decomposer": 98,
+    "fast_matcher": 98
+  },
+  "consensus_correct": 98,
+  "weirdest_correct": 98,
+  "random_correct": 98,
+  "cases_where_weirdest_beats_consensus": [],
+  "cases_where_consensus_beats_weirdest": [],
+  "divergence_scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "per_puzzle_divergence": [
+    {
+      "puzzle_id": 0,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 1,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 2,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 3,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 4,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 5,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 6,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 7,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 8,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 9,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 10,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 11,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 12,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 13,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 14,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 15,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 16,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 17,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 18,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 19,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 20,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 21,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 22,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 23,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 24,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 25,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 26,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 27,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 28,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 29,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 30,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 31,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 32,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 33,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 34,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 35,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 36,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 37,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 38,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 39,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 40,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 41,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 42,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 43,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 44,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 45,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 46,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 47,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 48,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 49,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 50,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 51,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 52,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 53,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 54,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 55,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 56,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 57,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 58,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 59,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 60,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 61,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 62,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 63,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 64,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 65,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 66,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 67,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 68,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 69,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 70,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 71,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 72,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 73,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 74,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 75,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 76,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 77,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 78,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 79,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 80,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 81,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 82,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 83,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 84,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 85,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 86,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 87,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 88,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 89,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 90,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 91,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 92,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 93,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 94,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 95,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 96,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 97,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 98,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 99,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 100,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 101,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 102,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 103,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 104,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 105,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 106,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 107,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 108,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 109,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 110,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 111,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 112,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 113,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 114,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 115,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 116,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 117,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 118,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 119,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 120,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 121,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 122,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 123,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 124,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 125,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 126,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 127,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 128,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 129,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 130,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 131,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 132,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 133,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 134,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 135,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 136,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 137,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 138,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 139,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 140,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 141,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 142,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 143,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 144,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 145,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 146,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 147,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 148,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 149,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 150,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 151,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 152,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 153,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 154,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 155,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 156,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 157,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 158,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 159,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 160,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 161,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 162,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 163,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 164,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 165,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 166,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 167,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 168,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 169,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 170,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 171,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 172,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 173,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 174,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 175,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 176,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 177,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 178,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 179,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 180,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 181,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 182,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 183,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 184,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 185,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 186,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 187,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 188,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 189,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 190,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 191,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 192,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 193,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 194,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 195,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 196,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 197,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 198,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 199,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 200,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 201,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 202,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 203,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 204,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 205,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 206,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 207,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 208,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 209,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 210,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 211,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 212,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 213,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 214,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 215,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 216,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 217,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 218,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 219,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 220,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 221,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 222,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 223,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 224,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 225,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 226,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 227,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 228,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 229,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 230,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 231,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 232,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 233,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 234,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 235,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 236,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 237,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 238,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 239,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 240,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 241,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 242,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 243,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 244,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 245,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 246,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 247,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 248,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 249,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 250,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 251,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 252,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 253,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 254,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 255,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 256,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 257,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 258,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 259,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 260,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 261,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 262,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 263,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 264,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 265,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 266,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 267,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 268,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 269,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 270,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 271,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 272,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 273,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 274,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 275,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 276,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 277,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 278,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 279,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 280,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 281,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 282,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 283,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 284,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 285,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 286,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 287,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 288,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 289,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 290,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 291,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 292,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 293,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 294,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 295,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 296,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 297,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 298,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    },
+    {
+      "puzzle_id": 299,
+      "divergence": 0.0,
+      "predictions": {
+        "lateral_thinker": "{'A': False, 'B': False, 'C': False}",
+        "deep_analyzer": "{'A': False, 'B': False, 'C': False}",
+        "assumption_challenger": "{'A': False, 'B': False, 'C': False}",
+        "systematic_decomposer": "{'A': False, 'B': False, 'C': False}",
+        "fast_matcher": "{'A': False, 'B': False, 'C': False}"
+      }
+    }
+  ],
+  "total_examples": 300,
+  "model_descriptions": {
+    "lateral_thinker": "Lateral Thinker (explores unexpected solutions)",
+    "deep_analyzer": "Deep Analyzer (follows logic chains deeply)",
+    "assumption_challenger": "Assumption Challenger (questions conclusions)",
+    "systematic_decomposer": "Systematic Decomposer (divide and conquer)",
+    "fast_matcher": "Fast Pattern Matcher (quick intuition)"
+  },
+  "consensus_accuracy": 0.32666666666666666,
+  "weirdest_accuracy": 0.32666666666666666,
+  "random_accuracy": 0.32666666666666666,
+  "individual_accuracy": {
+    "lateral_thinker": 0.32666666666666666,
+    "deep_analyzer": 0.32666666666666666,
+    "assumption_challenger": 0.32666666666666666,
+    "systematic_decomposer": 0.32666666666666666,
+    "fast_matcher": 0.32666666666666666
+  },
+  "avg_divergence": 0.0,
+  "max_divergence": 0.0,
+  "min_divergence": 0.0,
+  "divergence_std": 0.0,
+  "puzzles_with_divergence": 0,
+  "percent_diverse": 0.0
+}

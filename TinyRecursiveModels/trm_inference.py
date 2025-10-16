@@ -58,6 +58,11 @@ class TRMInference:
             
             # Load weights
             state_dict = torch.load(self.checkpoint_path, map_location=self.device)
+            
+            # Strip _orig_mod. prefix if present (from torch.compile)
+            if any(k.startswith('_orig_mod.') for k in state_dict.keys()):
+                state_dict = {k.replace('_orig_mod.', ''): v for k, v in state_dict.items()}
+            
             model.load_state_dict(state_dict)
         
         return model

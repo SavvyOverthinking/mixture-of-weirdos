@@ -1,0 +1,28 @@
+# Fast Pattern Matcher - Quick heuristics, trust intuition
+# Strategy: Small, fast, decisive
+
+name: recursive_reasoning.trm@TinyRecursiveReasoningModel_ACTV1
+loss:
+  name: losses@ACTLossHead
+  loss_type: stablemax_cross_entropy
+
+# Forces quick decisions
+halt_exploration_prob: 0.2  # Loose - easy to stop
+halt_max_steps: 12
+
+H_cycles: 2
+L_cycles: 2  # VERY LOW - must decide quickly
+
+H_layers: 0
+L_layers: 2
+
+hidden_size: 256  # SMALLER - faster, more intuitive
+num_heads: 4  # Fewer heads
+expansion: 4
+
+puzzle_emb_ndim: ${.hidden_size}
+pos_encodings: rope
+forward_dtype: bfloat16
+mlp_t: False
+puzzle_emb_len: 16
+no_ACT_continue: True
