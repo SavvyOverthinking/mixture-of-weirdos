@@ -1,0 +1,39 @@
+# Logic Puzzle training config
+
+defaults:
+  - arch: trm
+  - _self_
+
+hydra:
+  output_subdir: null
+
+# Data path
+data_paths: ['data/logic-puzzles']
+data_paths_test: ['data/logic-puzzles']
+
+evaluators: []  # No special evaluator needed for now
+
+# Hyperparams - Training
+global_batch_size: 32  # Smaller batch for small dataset
+
+epochs: 500  # Consistent training for all variants
+eval_interval: 100  # Eval every 100 epochs
+checkpoint_every_eval: True
+
+lr: 1e-4
+lr_min_ratio: 1.0
+lr_warmup_steps: 200
+
+beta1: 0.9
+beta2: 0.95
+weight_decay: 0.1
+puzzle_emb_weight_decay: 0.1
+
+puzzle_emb_lr: 1e-3
+
+seed: 0
+min_eval_interval: 0
+
+ema: True
+ema_rate: 0.999
+freeze_weights: False

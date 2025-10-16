@@ -58,3 +58,7 @@ Thumbs.db
 # Keep structure but ignore contents
 !data/.gitkeep
 !checkpoints/.gitkeep
+Scripts/ 
+Lib/ 
+pyvenv.cfg 
+share/ 
